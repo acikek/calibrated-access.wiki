@@ -1,0 +1,8 @@
+- ["Password Fail (Decisive Rejection)" by SilverIllusionist](https://freesound.org/people/SilverIllusionist/sounds/662782/)
+- ["Password Fail (Worried Bleeps).wav" by SilverIllusionist](https://freesound.org/people/SilverIllusionist/sounds/662784/)
+- ["Password Fail (Angry Beeps)" by SilverIllusionist](https://freesound.org/people/SilverIllusionist/sounds/662780/)
+- ["Button_10.wav" by distillerystudio](https://freesound.org/people/distillerystudio/sounds/327731/#)
+- ["Button_06.wav" by distillerystudio](https://freesound.org/people/distillerystudio/sounds/327729/#)
+- ["Button_08.wav" by distillerystudio](https://freesound.org/people/distillerystudio/sounds/327727/#)
+- ["Beam button" by original_sound](https://freesound.org/people/original_sound/sounds/364657/#), mixed with the following
+- ["Notification (Strange Pulse)" by SilverIllusionist](https://freesound.org/people/SilverIllusionist/sounds/669852/#)
